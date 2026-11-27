@@ -1,34 +1,53 @@
-# Machine Learning, Day by Day
+# Machine Learning Learning Journey
 
-Local-only learning folder. Nothing here is uploaded anywhere.
+A structured, day-by-day record of learning machine learning with Python and scikit-learn. Each lesson pairs short notes with hands-on code, and every day ends with a small project I write myself.
 
-## How it works
-- One small lesson per day in `lessons/dayNN_topic/`.
-- Each lesson has `notes.md` (the idea in plain words) and `practice.py` (code to run and tweak).
-- Ask Claude: "start day N" and it writes the lesson, then you run it and ask questions.
-- Log what you learned in `progress.md`.
+## Progress
 
-## Roadmap
-| Day | Topic |
-|-----|-------|
-| 1 | What is ML? Data, features, labels, train/test split |
-| 2 | Linear regression (the line of best fit) |
-| 3 | Loss, gradient descent, R² and RMSE |
-| 4 | Multiple & polynomial regression, overfitting |
-| 5 | Regularization: Ridge and Lasso |
-| 6 | Logistic regression (classification) |
-| 7 | Review + mini project |
-| 8 | Decision trees |
-| 9 | Random forest |
-| 10 | Cross-validation and hyperparameter tuning |
-| 11 | Gradient boosting |
-| 12 | Evaluation: confusion matrix, precision/recall, ROC |
-| 13 | Feature engineering and pipelines |
-| 14 | Final project |
+| Day | Topic | Status |
+|-----|-------|--------|
+| 1 | ML basics: features, labels, train/test split | Planned |
+| 2 | Linear regression | Planned |
+| 3 | Loss, gradient descent, R² and RMSE | Planned |
+| 4 | Multiple and polynomial regression, overfitting | Planned |
+| 5 | Regularization: Ridge and Lasso | Planned |
+| 6 | Logistic regression | Planned |
+| 7 | Review and mini project | Planned |
+| 8 | Decision trees | Planned |
+| 9 | Random forest | Done |
+| 10 | Cross-validation and hyperparameter tuning | Planned |
+| 11 | Gradient boosting | Planned |
+| 12 | Evaluation: confusion matrix, precision/recall, ROC | Planned |
+| 13 | Feature engineering and pipelines | Planned |
+| 14 | Final project | Planned |
 
-## Setup (once)
-```powershell
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-pip install -r requirements.txt
+Detailed daily reflections are in [progress.md](progress.md).
+
+## Highlights
+
+- **Day 9, Random forest:** compared linear regression, a single decision tree and a random forest on the California housing data (test R² 0.59, 0.59 and 0.80). Explored how `max_depth`, `max_features` and the number of trees affect over- and underfitting. Built a wine classifier end to end (stratified split, training, evaluation, feature importance) and validated it with cross-validation (about 0.98 accuracy).
+
+## Repository structure
+
 ```
+lessons/
+  dayNN_topic/
+    notes.md          concept summary and my own findings
+    practice.ipynb    guided exercises
+    my_*.ipynb        projects written from scratch
+progress.md           daily log
+requirements.txt      dependencies
+```
+
+## Setup
+
+```powershell
+python -m venv venv
+.\venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+jupyter lab
+```
+
+## Tools
+
+Python, NumPy, pandas, Matplotlib, scikit-learn, Jupyter.
